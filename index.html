@@ -12,13 +12,6 @@
 
     <link rel="stylesheet" href="style.css?v=20261020-branco">
     <link rel="stylesheet" href="lobi-aurora.css?v=20261114-black">
-<style id="flloro-group-identity">
-.flloro-signature{display:inline-flex;align-items:baseline;justify-content:center;flex-wrap:wrap;gap:.3em;font-family:inherit;font-size:12px;font-weight:400;letter-spacing:.025em;line-height:1.5;color:inherit;opacity:.78;text-transform:none}
-.flloro-signature strong{font-family:inherit;font-size:inherit;font-weight:650;letter-spacing:0;text-transform:none;color:inherit}
-.flloro-endorsement{display:block;text-align:center;padding:12px 8px;margin-top:12px;border-top:1px solid currentColor;border-color:rgba(128,128,128,.2)}
-.flloro-signature.flloro-compact{display:flex;justify-content:flex-start;font-size:11px;margin-top:4px;letter-spacing:0}
-@media(max-width:480px){.flloro-signature{font-size:11px}.flloro-endorsement{margin-top:8px;padding:10px 4px}}
-</style>
 <style id="flloro-palette-2026">
 /* Flloro Group — identidade visual 2026-12 */
 :root{--flloro-bg:#09090b;--flloro-panel:#141416;--flloro-raised:#1e1b25;--flloro-line:#302a3b;--flloro-accent:#a855f7;--flloro-accent-light:#c084fc;--flloro-text:#f5f3fa;--flloro-muted:#aaa5b5}
@@ -28,6 +21,14 @@
 html{color-scheme:dark}html body{background:#09090b!important;color:#f5f3fa!important}body{accent-color:#a855f7}
 :root{--black:#09090b;--black-soft:#141416;--black-card:#141416;--gray:#1e1b25;--green:#a855f7;--green-hover:#c084fc;--aurora-pink:#a855f7;--aurora-cyan:#c084fc;--aurora-violet:#7c3aed}
 html body{background-image:radial-gradient(ellipse at 10% 8%,#a855f718,transparent 45%)!important}.hero::before{background:radial-gradient(ellipse at 24% 30%,#7c3aed66,transparent 48%),radial-gradient(ellipse at 82% 70%,#a855f744,transparent 48%),#09090b!important}.hero h1 span,.manifesto h2 span{background:linear-gradient(100deg,#c084fc,#a855f7,#e9d5ff);background-clip:text;-webkit-background-clip:text;-webkit-text-fill-color:transparent}.hero h1 span::after,.hero-detail.green,.hero-detail.red{background:#a855f7!important;box-shadow:0 0 24px #a855f7!important}.nav a::after{background:#a855f7}.nav a:hover,.icon-btn:hover{color:#c084fc!important}.header,.marquee,.footer{background-color:#141416!important}.products-section,.lobi-dynamic-section,.lobi-section,.lobi-custom-section{background-color:#09090b!important}
+</style>
+<style id="flloro-footer-identity">
+.flloro-footer{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:8px;margin:12px auto 0;padding:20px 16px max(24px,env(safe-area-inset-bottom));width:100%;box-sizing:border-box;text-align:center;background:transparent;border:0;line-height:1.25;text-transform:none}
+.flloro-footer-mark{display:block;width:28px;height:3px;border-radius:2px;background:#c000ff}
+.flloro-footer-word{display:block;color:#a1a1aa;font-family:"Space Grotesk",Inter,system-ui,sans-serif;font-size:17.6px;font-weight:400;letter-spacing:-.025em;line-height:1.25;text-transform:none}
+.flloro-footer-word strong{color:#ededf0;font-family:inherit;font-size:inherit;font-weight:600;letter-spacing:inherit;text-transform:none}
+html[data-theme="light"] .flloro-footer-word,body[data-theme="light"] .flloro-footer-word{color:#686875}
+html[data-theme="light"] .flloro-footer-word strong,body[data-theme="light"] .flloro-footer-word strong{color:#29292f}
 </style>
 </head>
 
@@ -210,7 +211,7 @@ html body{background-image:radial-gradient(ellipse at 10% 8%,#a855f718,transpare
     </footer>
 
     <div class="copyright">
-        © 2026 Lobi Lifestyle<div class="flloro-endorsement"><span class="flloro-signature">Uma marca <strong>Flloro Group</strong></span></div>
+        © 2026 Lobi Lifestyle<div class="flloro-footer" aria-label="Flloro Group"><span class="flloro-footer-mark" aria-hidden="true"></span><span class="flloro-footer-word"><strong>Flloro</strong> <span>Group</span></span></div>
     </div>
 
 
